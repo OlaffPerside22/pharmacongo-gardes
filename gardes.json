@@ -1,0 +1,203 @@
+{
+ "maj": "2026-12-18T09:02Z",
+ "note": "Fichier lu par l'application PharmaCongo a chaque demarrage. Ne pas renommer.",
+ "semaines": [
+  {
+   "ville": "Pointe-Noire",
+   "debut": "2026-12-14",
+   "fin": "2026-12-20",
+   "groupe": "",
+   "source": "pharmagarde.cg et chaîne WhatsApp « Pharmacies de Garde du Congo »",
+   "pharmacies": [
+    {
+     "id": "290",
+     "horaire": "24h/24",
+     "adresse": "Révolution après X-Oil"
+    },
+    {
+     "id": "294",
+     "horaire": "24h/24",
+     "adresse": "20 Av. Jacques Opango, Pointe-Noire, en Face du Camp 31 juillet",
+     "tel": [
+      "05 619 31 50"
+     ]
+    },
+    {
+     "id": "pn-coeurjoyeux",
+     "horaire": "24h/24",
+     "nom": "Cœur Joyeux",
+     "arrondissement": "Lumumba",
+     "lat": -4.787,
+     "lng": 11.861,
+     "adresse": "Derrière Regal Lumumba"
+    },
+    {
+     "id": "324",
+     "horaire": "24h/24",
+     "adresse": "Le Gorille"
+    },
+    {
+     "id": "344",
+     "horaire": "24h/24",
+     "adresse": "Quartier 8 Mpaka"
+    },
+    {
+     "id": "356",
+     "horaire": "24h/24",
+     "adresse": "Vindoulou",
+     "tel": [
+      "06 856 26 64"
+     ]
+    },
+    {
+     "id": "310",
+     "horaire": "24h/24",
+     "adresse": "Patra avant station"
+    },
+    {
+     "id": "341",
+     "horaire": "24h/24",
+     "adresse": "Tié-Tié Secrétariat"
+    },
+    {
+     "id": "pn-grandemosquee",
+     "horaire": "24h/24",
+     "nom": "Grande Mosquée",
+     "arrondissement": "Lumumba",
+     "lat": -4.787,
+     "lng": 11.861,
+     "adresse": "Face Grande Mosquée"
+    },
+    {
+     "id": "pn-janeviale",
+     "horaire": "24h/24",
+     "nom": "Jane Viale",
+     "arrondissement": "Mvoumvou",
+     "lat": -4.795,
+     "lng": 11.874,
+     "adresse": "Grand marché zone Dubai-City"
+    },
+    {
+     "id": "373",
+     "horaire": "24h/24",
+     "adresse": "Pont Siafoumou"
+    },
+    {
+     "id": "380",
+     "horaire": "24h/24",
+     "adresse": "Terminus Mbota Rock"
+    },
+    {
+     "id": "295",
+     "horaire": "24h/24",
+     "adresse": "Tchimbamba arrêt SNE"
+    },
+    {
+     "id": "323",
+     "horaire": "24h/24",
+     "adresse": "100 m Mairie Mvou-Mvou vers Grand Marché"
+    },
+    {
+     "id": "372",
+     "horaire": "24h/24",
+     "adresse": "Marché Nkouikou"
+    },
+    {
+     "id": "355",
+     "horaire": "24h/24",
+     "adresse": "Loandjili Rond-point"
+    },
+    {
+     "id": "304",
+     "horaire": "24h/24",
+     "adresse": "Côte Mateve",
+     "tel": [
+      "04 092 10 85"
+     ]
+    },
+    {
+     "id": "289",
+     "horaire": "24h/24",
+     "adresse": "KM4 bord-bord",
+     "tel": [
+      "04 044 44 41"
+     ]
+    },
+    {
+     "id": "374",
+     "horaire": "24h/24",
+     "adresse": "Makayabou"
+    },
+    {
+     "id": "375",
+     "horaire": "24h/24",
+     "adresse": "Makayabou"
+    },
+    {
+     "id": "291",
+     "horaire": "24h/24",
+     "adresse": "Aéroport FLM"
+    },
+    {
+     "id": "342",
+     "horaire": "24h/24",
+     "adresse": "Fond Tié-Tié"
+    },
+    {
+     "id": "343",
+     "horaire": "24h/24",
+     "adresse": "Fond Tié-Tié"
+    },
+    {
+     "id": "288",
+     "horaire": "24h/24",
+     "adresse": "Rond-point Kassaï",
+     "tel": [
+      "04 446 32 35"
+     ]
+    },
+    {
+     "id": "292",
+     "horaire": "24h/24",
+     "adresse": "La Base, Croisement Pemba"
+    },
+    {
+     "id": "287",
+     "horaire": "24h/24",
+     "adresse": "Bd du Général Charles de Gaulle - Immeuble de la CNSS – Face de la Citronnelle",
+     "tel": [
+      "05 203 59 67"
+     ]
+    },
+    {
+     "id": "pn-montsinai",
+     "horaire": "24h/24",
+     "nom": "Mont Sinaï",
+     "arrondissement": "Lumumba",
+     "lat": -4.787,
+     "lng": 11.861,
+     "adresse": "Av. Dallette, raffinerie"
+    },
+    {
+     "id": "293",
+     "horaire": "24h/24",
+     "adresse": "Face maison d'arrêt, Mpita"
+    },
+    {
+     "id": "315",
+     "horaire": "24h/24",
+     "adresse": "Arrêt Fernand N. Ngoyo"
+    },
+    {
+     "id": "pn-delafrontiere",
+     "horaire": "24h/24",
+     "nom": "de la Frontière",
+     "arrondissement": "Tchiamba-Nzassi",
+     "lat": -4.92,
+     "lng": 12.03,
+     "adresse": "Route de la frontière Cabinda"
+    }
+   ]
+  }
+ ]
+}
