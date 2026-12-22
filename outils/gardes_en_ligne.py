@@ -17,7 +17,8 @@ CENTRES = {'Lumumba': (-4.7870, 11.8610), 'Mvoumvou': (-4.7950, 11.8740), 'Tié-
 ALIAS = {'shekyna': 'schekina', 'ebenezer': 'benezer', 'ebenezer2': 'benezer', 'loandjili': 'rondpointloandjili',
          'delhopital': 'delhopitalcoeurjoyeux', 'delabase': 'avenuedelabase', 'ducentreville': 'centreville',
          'pharmalife': 'pharmalife', 'julyo': 'julyd', 'ngoyopeage': 'ngoyopeage', 'rigobertmarie': 'rigobertetmarie',
-         'rigobert': 'rigobertetmarie', 'agape': 'agape', 'marchecotemateve': 'marchecotemateve'}
+         'rigobert': 'rigobertetmarie', 'agape': 'agape', 'marchecotemateve': 'marchecotemateve',
+         'delafoire': 'lafoire', 'roidesrois': 'roisdesrois', 'saintmichel': 'nouvellephciestmichelarchange'}
 COMBINES = {'terminustimo': ['terminus', 'timo'], 'rigobertmkb418': ['rigobertetmarie', 'mkb418']}
 
 
