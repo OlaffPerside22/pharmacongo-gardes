@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T09:50Z",
+ "maj": "2026-12-22T09:51Z",
  "note": "Fichier lu par l'application PharmaCongo a chaque demarrage. Ne pas renommer.",
  "semaines": [
   {
@@ -314,30 +314,18 @@
      "adresse": "Vindoulou"
     },
     {
-     "id": "pn-roidesrois",
+     "id": "299",
      "horaire": "24h/24",
-     "nom": "Roi des Rois",
-     "arrondissement": "Lumumba",
-     "lat": -4.787,
-     "lng": 11.861,
      "adresse": "Rond-point Lumumba"
     },
     {
-     "id": "pn-saintmichel",
+     "id": "328",
      "horaire": "24h/24",
-     "nom": "Saint-Michel",
-     "arrondissement": "Mvoumvou",
-     "lat": -4.795,
-     "lng": 11.874,
      "adresse": "Carrefour Matendé"
     },
     {
-     "id": "pn-delafoire",
+     "id": "327",
      "horaire": "24h/24",
-     "nom": "de la Foire",
-     "arrondissement": "Mvoumvou",
-     "lat": -4.795,
-     "lng": 11.874,
      "adresse": "Face foire"
     }
    ]
