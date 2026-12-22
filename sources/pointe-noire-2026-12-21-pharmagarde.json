@@ -1,0 +1,132 @@
+{
+ "semaine_debut": "2026-12-21",
+ "semaine_fin": "2026-12-27",
+ "pharmacies": [
+  {
+   "nom": "Pharmacie Adonaï",
+   "arrondissement": "1er arrondissement Lumumba",
+   "adresse": "La Base vers Ilama",
+   "telephone": ""
+  },
+  {
+   "nom": "Pharmacie Case du Parti",
+   "arrondissement": "2e arrondissement Mvou-Mvou",
+   "adresse": "Case du Parti PCT Mvou-mvou",
+   "telephone": ""
+  },
+  {
+   "nom": "Pharmacie Dine",
+   "arrondissement": "1er arrondissement Lumumba",
+   "adresse": "Mpita Vers centre IF Tchikaya",
+   "telephone": "+242 06 751 49 10"
+  },
+  {
+   "nom": "Pharmacie Esther",
+   "arrondissement": "3e arrondissement Tié-Tié",
+   "adresse": "Pharmacie Tie-Tie",
+   "telephone": "+242 05 699 40 15"
+  },
+  {
+   "nom": "Pharmacie Fal'h",
+   "arrondissement": "1er arrondissement Lumumba",
+   "adresse": "Arrêt Loukabou",
+   "telephone": ""
+  },
+  {
+   "nom": "Pharmacie Forum Santé",
+   "arrondissement": "1er arrondissement Lumumba",
+   "adresse": "Vers fokou Grand-marché",
+   "telephone": ""
+  },
+  {
+   "nom": "Pharmacie Galilée",
+   "arrondissement": "6e arrondissement Ngoyo",
+   "adresse": "Mayinga",
+   "telephone": ""
+  },
+  {
+   "nom": "Pharmacie Hadriel",
+   "arrondissement": "4e arrondissement Loandjili",
+   "adresse": "Nkouikou",
+   "telephone": ""
+  },
+  {
+   "nom": "Pharmacie La Vitalité",
+   "arrondissement": "6e arrondissement Ngoyo",
+   "adresse": "Patra hopital Général",
+   "telephone": ""
+  },
+  {
+   "nom": "Pharmacie Latin",
+   "arrondissement": "2e arrondissement Mvou-Mvou",
+   "adresse": "Vers Marché Mayaka",
+   "telephone": "+242 05 570 14 95"
+  },
+  {
+   "nom": "Pharmacie Le Rocher",
+   "arrondissement": "2e arrondissement Mvou-Mvou",
+   "adresse": "Ligne 1 Avant rond-point Mawata",
+   "telephone": ""
+  },
+  {
+   "nom": "Pharmacie Liberté Nouvelle Écriture",
+   "arrondissement": "3e arrondissement Tié-Tié",
+   "adresse": "Face hopital de base Tie-Tie",
+   "telephone": ""
+  },
+  {
+   "nom": "Pharmacie Marché Mbota",
+   "arrondissement": "4e arrondissement Loandjili",
+   "adresse": "Marché mbota",
+   "telephone": ""
+  },
+  {
+   "nom": "Pharmacie Mavrè",
+   "arrondissement": "1er arrondissement Lumumba",
+   "adresse": "Face Total Centre ville",
+   "telephone": ""
+  },
+  {
+   "nom": "Pharmacie Medina",
+   "arrondissement": "1er arrondissement Lumumba",
+   "adresse": "Tchimbamba vers Vachéro",
+   "telephone": ""
+  },
+  {
+   "nom": "Pharmacie OCH",
+   "arrondissement": "1er arrondissement Lumumba",
+   "adresse": "Vers Marche Och, vers le Marché OUI",
+   "telephone": ""
+  },
+  {
+   "nom": "Pharmacie Pascal",
+   "arrondissement": "6e arrondissement Ngoyo",
+   "adresse": "Mpaka",
+   "telephone": ""
+  },
+  {
+   "nom": "Pharmacie Phoenix",
+   "arrondissement": "4e arrondissement Loandjili",
+   "adresse": "Vindoulou",
+   "telephone": ""
+  },
+  {
+   "nom": "Pharmacie Roi des Rois",
+   "arrondissement": "1er arrondissement Lumumba",
+   "adresse": "Rond-point Lumumba",
+   "telephone": ""
+  },
+  {
+   "nom": "Pharmacie Saint-Michel",
+   "arrondissement": "2e arrondissement Mvou-Mvou",
+   "adresse": "Carrefour Matendé",
+   "telephone": ""
+  },
+  {
+   "nom": "Pharmacie de la Foire",
+   "arrondissement": "2e arrondissement Mvou-Mvou",
+   "adresse": "Face foire",
+   "telephone": ""
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T09:02Z",
+ "maj": "2026-12-22T09:50Z",
  "note": "Fichier lu par l'application PharmaCongo a chaque demarrage. Ne pas renommer.",
  "semaines": [
   {
@@ -196,6 +196,149 @@
      "lat": -4.92,
      "lng": 12.03,
      "adresse": "Route de la frontière Cabinda"
+    }
+   ]
+  },
+  {
+   "ville": "Pointe-Noire",
+   "debut": "2026-12-21",
+   "fin": "2026-12-27",
+   "groupe": "",
+   "source": "pharmagarde.cg (saisi depuis les affiches terrain)",
+   "pharmacies": [
+    {
+     "id": "334",
+     "horaire": "24h/24",
+     "adresse": "La Base vers Ilama"
+    },
+    {
+     "id": "325",
+     "horaire": "24h/24",
+     "adresse": "Case du Parti PCT Mvou-mvou"
+    },
+    {
+     "id": "301",
+     "horaire": "24h/24",
+     "adresse": "Mpita Vers centre IF Tchikaya",
+     "tel": [
+      "06 751 49 10"
+     ]
+    },
+    {
+     "id": "347",
+     "horaire": "24h/24",
+     "adresse": "Pharmacie Tie-Tie",
+     "tel": [
+      "05 699 40 15"
+     ]
+    },
+    {
+     "id": "296",
+     "horaire": "24h/24",
+     "adresse": "Arrêt Loukabou"
+    },
+    {
+     "id": "300",
+     "horaire": "24h/24",
+     "adresse": "Vers fokou Grand-marché"
+    },
+    {
+     "id": "312",
+     "horaire": "24h/24",
+     "adresse": "Mayinga"
+    },
+    {
+     "id": "359",
+     "horaire": "24h/24",
+     "adresse": "Nkouikou"
+    },
+    {
+     "id": "313",
+     "horaire": "24h/24",
+     "adresse": "Patra hopital Général"
+    },
+    {
+     "id": "326",
+     "horaire": "24h/24",
+     "adresse": "Vers Marché Mayaka",
+     "tel": [
+      "05 570 14 95"
+     ]
+    },
+    {
+     "id": "329",
+     "horaire": "24h/24",
+     "adresse": "Ligne 1 Avant rond-point Mawata"
+    },
+    {
+     "id": "pn-libertenouvelleecriture",
+     "horaire": "24h/24",
+     "nom": "Liberté Nouvelle Écriture",
+     "arrondissement": "Tié-Tié",
+     "lat": -4.778,
+     "lng": 11.879,
+     "adresse": "Face hopital de base Tie-Tie"
+    },
+    {
+     "id": "358",
+     "horaire": "24h/24",
+     "adresse": "Marché mbota"
+    },
+    {
+     "id": "pn-mavre",
+     "horaire": "24h/24",
+     "nom": "Mavrè",
+     "arrondissement": "Lumumba",
+     "lat": -4.787,
+     "lng": 11.861,
+     "adresse": "Face Total Centre ville"
+    },
+    {
+     "id": "297",
+     "horaire": "24h/24",
+     "adresse": "Tchimbamba vers Vachéro"
+    },
+    {
+     "id": "298",
+     "horaire": "24h/24",
+     "adresse": "Vers Marche Och, vers le Marché OUI"
+    },
+    {
+     "id": "306",
+     "horaire": "24h/24",
+     "adresse": "Mpaka"
+    },
+    {
+     "id": "357",
+     "horaire": "24h/24",
+     "adresse": "Vindoulou"
+    },
+    {
+     "id": "pn-roidesrois",
+     "horaire": "24h/24",
+     "nom": "Roi des Rois",
+     "arrondissement": "Lumumba",
+     "lat": -4.787,
+     "lng": 11.861,
+     "adresse": "Rond-point Lumumba"
+    },
+    {
+     "id": "pn-saintmichel",
+     "horaire": "24h/24",
+     "nom": "Saint-Michel",
+     "arrondissement": "Mvoumvou",
+     "lat": -4.795,
+     "lng": 11.874,
+     "adresse": "Carrefour Matendé"
+    },
+    {
+     "id": "pn-delafoire",
+     "horaire": "24h/24",
+     "nom": "de la Foire",
+     "arrondissement": "Mvoumvou",
+     "lat": -4.795,
+     "lng": 11.874,
+     "adresse": "Face foire"
     }
    ]
   }
